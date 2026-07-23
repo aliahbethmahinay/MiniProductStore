@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ABout Time</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 class="site-title"><span class="title-highlight">AB</span>out Time</h1>
+        <p class="tag">Curated watches for him and her.</p>
+      </div>
+      <div class="hero-flag">Timeless style, modern edge</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-label">Elevate your wrist</p>
+        <h2 class="hero-title">Luxury-inspired watches for modern men and women.</h2>
+        <p class="hero-text">Discover carefully selected timepieces with gold details, polished finishes, and sleek silhouettes. Tap Add to Cart and watch your collection grow.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="hero-view-cart" class="btn primary">View Cart</button>
+      </div>
+    </section>
+
+    <section class="products" aria-labelledby="products-heading">
+      <h2 id="products-heading" class="section-title">Featured Watches</h2>
+      <div id="products-list" class="cards-grid">
+      </div>
+    </section>
+  </main>
+
+  <div id="cart-panel" class="cart-panel" aria-hidden="true">
+    <div class="cart-panel-bar">
+      <div class="cart-bar-left">
+        <strong>Shopping Cart</strong>
+        <span id="cart-count-badge" class="cart-badge">0</span>
+      </div>
+      <div class="cart-bar-right">
+        <div class="total">Total: <span id="cart-total">₱0.00</span></div>
+        <button id="view-cart" class="btn ghost">View Cart</button>
+      </div>
+    </div>
+
+    <div class="cart-panel-body">
+      <div id="cart-contents" class="cart-contents">
+      </div>
+      <div class="cart-footer">
+        <button id="checkout" class="btn primary" disabled>Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-brand">
+      <span class="footer-logo"><span class="title-highlight">AB</span>out Time</span>
+      <span class="footer-copy">2026 · by Aliah Beth</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
